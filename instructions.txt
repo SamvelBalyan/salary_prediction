@@ -1,0 +1,18 @@
+Salary Prediction Project - Instructions
+
+1) Files
+- salary_prediction.py  : main script
+- salary_data.csv       : your dataset (you provide this)
+- README.md             : project overview
+- requirements.txt      : dependencies
+
+2) Run
+pip install -r requirements.txt
+python salary_prediction.py
+
+3) Dataset
+The script expects salary_data.csv with columns:
+Age, Gender, Education Level, Job Title, Years of Experience, Salary
+
+If the file is missing, the script creates a synthetic dataset as a demo.
+Replace salary_data.csv with a real dataset to get meaningful metrics.
